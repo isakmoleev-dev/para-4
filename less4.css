@@ -1,0 +1,17 @@
+ol { 
+} 
+ul li { 
+list-style-type: upper-roman; 
+list-style-image: url(one.png); 
+padding-left: 10px; 
+}
+#ls { 
+} 
+#list1 { 
+} 
+#list2 { 
+width: 250px; 
+background-color: #ffccff; 
+list-style-position: inside; 
+list-style-position: outside; 
+}
